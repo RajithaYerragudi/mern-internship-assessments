@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Feedback Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .container {
+            width: 600px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 20px;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        .name-box {
+            display: flex;
+            gap: 10px;
+        }
+
+        .name-box input {
+            width: 100%;
+            padding: 8px;
+        }
+
+        input[type="email"] {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        .stars {
+            color: orange;
+            font-size: 28px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #f5f5f5;
+        }
+
+        .left {
+            text-align: left;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <form>
+
+            <label>Name <span style="color:red;">*</span></label><br><br>
+
+            <div class="name-box">
+                <div>
+                    <input type="text">
+                    <small>First</small>
+                </div>
+
+                <div>
+                    <input type="text">
+                    <small>Last</small>
+                </div>
+            </div>
+
+            <br>
+
+            <label>Email <span style="color:red;">*</span></label><br><br>
+
+            <input type="email">
+
+            <br><br>
+
+            <label>Your Experience <span style="color:red;">*</span></label>
+
+            <div class="stars">
+                ★ ★ ★ ★ ★
+            </div>
+
+            <p>Overall, how would you rate your experience with us?</p>
+
+            <label>How satisfied are you with <span style="color:red;">*</span></label>
+
+            <table>
+
+                <tr>
+                    <th></th>
+                    <th>Very Unsatisfied</th>
+                    <th>Unsatisfied</th>
+                    <th>Neutral</th>
+                    <th>Satisfied</th>
+                    <th>Very Satisfied</th>
+                </tr>
+
+                <tr>
+                    <td class="left">Purchase</td>
+                    <td><input type="radio" name="purchase"></td>
+                    <td><input type="radio" name="purchase"></td>
+                    <td><input type="radio" name="purchase"></td>
+                    <td><input type="radio" name="purchase"></td>
+                    <td><input type="radio" name="purchase"></td>
+                </tr>
+
+                <tr>
+                    <td class="left">Service</td>
+                    <td><input type="radio" name="service"></td>
+                    <td><input type="radio" name="service"></td>
+                    <td><input type="radio" name="service"></td>
+                    <td><input type="radio" name="service"></td>
+                    <td><input type="radio" name="service"></td>
+                </tr>
+
+                <tr>
+                    <td class="left">Company Overall</td>
+                    <td><input type="radio" name="company"></td>
+                    <td><input type="radio" name="company"></td>
+                    <td><input type="radio" name="company"></td>
+                    <td><input type="radio" name="company"></td>
+                    <td><input type="radio" name="company"></td>
+                </tr>
+
+            </table>
+
+            <br>
+
+            <label>How likely are you to <span style="color:red;">*</span></label>
+
+            <table>
+
+                <tr>
+                    <th></th>
+                    <th>Very Unlikely</th>
+                    <th>Unlikely</th>
+                    <th>Neutral</th>
+                    <th>Likely</th>
+                    <th>Very Likely</th>
+                </tr>
+
+                <tr>
+                    <td class="left">Buy from us again</td>
+                    <td><input type="radio" name="buy"></td>
+                    <td><input type="radio" name="buy"></td>
+                    <td><input type="radio" name="buy"></td>
+                    <td><input type="radio" name="buy"></td>
+                    <td><input type="radio" name="buy"></td>
+                </tr>
+
+                <tr>
+                    <td class="left">Recommend our product to others</td>
+                    <td><input type="radio" name="recommend1"></td>
+                    <td><input type="radio" name="recommend1"></td>
+                    <td><input type="radio" name="recommend1"></td>
+                    <td><input type="radio" name="recommend1"></td>
+                    <td><input type="radio" name="recommend1"></td>
+                </tr>
+
+                <tr>
+                    <td class="left">Recommend our company to others</td>
+                    <td><input type="radio" name="recommend2"></td>
+                    <td><input type="radio" name="recommend2"></td>
+                    <td><input type="radio" name="recommend2"></td>
+                    <td><input type="radio" name="recommend2"></td>
+                    <td><input type="radio" name="recommend2"></td>
+                </tr>
+
+            </table>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
